@@ -1,0 +1,8 @@
+Great question—knowing the right Linux commands is crucial for WebSphere (WAS) administration, and interviewers often check whether you’re comfortable on the command line. Here’s a list of most-used Linux commands for a WAS Admin, plus brief explanations you can use to confidently answer in interviews:
+
+🔹 Process & Memory Management
+✅ ps -ef | grep java
+Find running WebSphere processes.
+
+✅ top / htop
+Monitor CPU & memory usage in real time.i

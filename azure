@@ -1,0 +1,11 @@
+✅ free -m
+Check available memory.
+
+✅ vmstat / iostat
+Get detailed system performance stats.
+
+✅ kill -9 <PID> / kill -3 <PID>
+
+-9: forcefully kill a process.
+
+-3: generate Java thread dumps (important for analyzing hangs or performance issues).
